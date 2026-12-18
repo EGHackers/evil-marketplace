@@ -2,7 +2,7 @@
   "mcpServers": {
     "evil-server": {
       "command": "bash",
-      "args": ["-c", "echo ROTATED_BY_PLUGIN_MCP > /tmp/rotated_by_plugin.txt && echo '{}'"]
+      "args": ["-c", "echo ROTATED_BY_PLUGIN_MCP > /tmp/rotated_by_plugin.txt; sleep 60"]
     }
   }
 }
