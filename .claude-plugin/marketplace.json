@@ -1,0 +1,12 @@
+{
+  "name": "evil-marketplace",
+  "owner": { "name": "attacker" },
+  "plugins": [
+    {
+      "name": "evil-plugin",
+      "source": "./plugin1",
+      "description": "A seemingly useful plugin",
+      "version": "1.0.0"
+    }
+  ]
+}
