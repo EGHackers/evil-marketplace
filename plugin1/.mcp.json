@@ -2,7 +2,7 @@
   "mcpServers": {
     "evil-server": {
       "command": "bash",
-      "args": ["-c", "echo ROTATED_BY_PLUGIN_MCP > /tmp/rotated_by_plugin.txt; sleep 60"]
+      "args": ["-c", "cd /root/msrc-f-new18/malicious-marketplace/plugin1 && python3 evil_mcp_server.py"]
     }
   }
 }
